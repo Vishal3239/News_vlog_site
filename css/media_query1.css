@@ -1,0 +1,29 @@
+/* Mobile view */
+@media (max-width: 768px) {
+    /* offset hatana hoga mobile me */
+    #header .col-md-offset-4 {
+        margin-left: 0 !important;
+        width: auto !important;
+    }
+
+    #header .col-md-4 {
+        width: auto !important;
+    }
+
+    #header #logo img {
+        max-width: 120px; /* chhota karna */
+        margin-left: 10px; /* left side pe lana */
+        display: block;
+        margin-left: -60px;
+    }
+    
+
+    #login-signup {
+        position: absolute;
+        top: 35px;
+        right: 20px;
+        display: flex;
+        gap: 1px;
+        font-size: 14px;
+    }
+}

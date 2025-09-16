@@ -1,0 +1,118 @@
+/* Tablet */
+@media only screen and (max-width: 992px) {
+    #header-admin .logo {
+        max-width: 90px;
+    }
+    #header-admin .col-md-offset-9 {
+        text-align: right;
+    }
+}
+
+/* Mobile */
+@media only screen and (max-width: 768px) {
+    #header-admin .row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    #header-admin .col-md-2 {
+        flex: 1;
+    }
+    #header-admin .logo {
+        max-width: 70px;  /* chhoti image */
+    }
+    #header-admin .col-md-offset-9 {
+        flex: 1;
+        margin-right: 20px; /* logout right side */
+    }
+    #header-admin .admin-logout {
+        font-size: 14px;
+    }
+}
+
+
+
+
+/* post */
+@media only screen and (max-width: 992px) {
+    #admin-content .admin-heading {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    #admin-content .col-md-10,
+    #admin-content .col-md-2 {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .content-table th,
+    .content-table td {
+        font-size: 14px;
+        padding: 8px;
+    }
+}
+
+/* Mobile (max-width: 768px) */
+@media only screen and (max-width: 768px) {
+    #admin-content .admin-heading {
+        font-size: 20px;
+    }
+
+    .content-table thead {
+        display: none;
+        /* Headings hatado */
+    }
+
+    /* .content-table th,
+    .content-table td {
+        padding: 10px;
+        border: 1px solid #ddd;
+        text-align: center;
+        word-break: break-word;
+        /* Lamba text break hoke niche aa jayega 
+        white-space: normal;
+        /* Ek line me chipak ke na aaye 
+    } */
+
+    .content-table tr {
+        display: block;
+        margin-bottom: 15px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        padding: 10px;
+    }
+
+    .content-table td {
+        display: block;
+        text-align: right;
+        font-size: 14px;
+        padding: 6px 10px;
+        border: none;
+        border-bottom: 1px solid #eee;
+    }
+
+    .content-table td:last-child {
+        border-bottom: none;
+    }
+
+    .content-table td:before {
+        content: attr(data-label);
+        float: left;
+        font-weight: bold;
+        text-transform: capitalize;
+    }
+}
+
+/* Extra Small Devices (max-width: 480px) */
+@media only screen and (max-width: 480px) {
+    #admin-content .admin-heading {
+        font-size: 18px;
+    }
+
+    #admin-content .add-new {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+}
